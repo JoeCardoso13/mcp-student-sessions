@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# SQLite database (generated at runtime)
+*.db
+
+# pytest
+.pytest_cache/
+
+# Environment
+.env
